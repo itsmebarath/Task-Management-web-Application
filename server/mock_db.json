@@ -1,0 +1,79 @@
+{
+  "users": [
+    {
+      "_id": "1776775066363",
+      "username": "jerry",
+      "email": "barathrajas0923@gmail.com",
+      "password": "$2b$10$acJssIDRNGSO9APmL6aKJOer4MbfuEyKwyCxjE4mgIRNZt0eFRY.6",
+      "createdAt": "2026-04-21T12:37:46.363Z"
+    },
+    {
+      "_id": "1776778975537",
+      "username": "testuser",
+      "email": "testuser@example.com",
+      "password": "$2b$10$Kbp4Oj5fU0ORkZT4lyaW6.vYU7Q3ceBwwA.Wi7vd/KFV3PPfpWgHa",
+      "createdAt": "2026-04-21T13:42:55.537Z"
+    },
+    {
+      "_id": "1776780319692",
+      "username": "barath",
+      "email": "barathrajsankar@gmail.com",
+      "password": "$2b$10$uNnLeUFMWBM62PMOUKWiJOTma.i.veY1lULuxntV2GlEyYLJkfncy",
+      "createdAt": "2026-04-21T14:05:19.692Z"
+    }
+  ],
+  "tasks": [
+    {
+      "_id": "1776775430903",
+      "title": "Finish project report",
+      "description": "Review final data metrics, summarize key findings, and format the document for the team review.",
+      "userId": "1776775066363",
+      "status": "Completed",
+      "createdAt": "2026-04-21T12:43:50.903Z"
+    },
+    {
+      "_id": "1776778738158",
+      "title": "e commerces website ",
+      "description": "build the e commeres website for the user",
+      "userId": "1776775066363",
+      "status": "Pending",
+      "createdAt": "2026-04-21T13:38:58.158Z"
+    },
+    {
+      "_id": "1776779107629",
+      "title": "Final Project Presentation",
+      "description": "Prepare the comprehensive PowerPoint presentation for the upcoming stakeholders' meeting. This should include the system architecture diagrams, user journey maps, and the final design mockups created in Figma.\nPurpose: Use this task with a future due date (e.g., tomorrow) to verify that the standard \"Pending\" warning and active countdown are displayed correctly.",
+      "dueDate": "2026-04-30T19:14",
+      "userId": "1776775066363",
+      "status": "Pending",
+      "createdAt": "2026-04-21T13:45:07.629Z"
+    },
+    {
+      "_id": "1776779520601",
+      "title": "Test Task",
+      "description": "",
+      "dueDate": "",
+      "userId": "1776778975537",
+      "status": "Completed",
+      "createdAt": "2026-04-21T13:52:00.601Z"
+    },
+    {
+      "_id": "1776780438166",
+      "title": " Final Project Presentation",
+      "description": "Description: Prepare the comprehensive PowerPoint presentation for the upcoming stakeholders' meeting. This should include the system architecture diagrams, user journey maps, and the final design mockups created in Figma.",
+      "dueDate": "",
+      "userId": "1776780319692",
+      "status": "Completed",
+      "createdAt": "2026-04-21T14:07:18.166Z"
+    },
+    {
+      "_id": "1776780475808",
+      "title": "Website Security Audit",
+      "description": " Conduct a full security scan of the production environment. Check for vulnerable dependencies, ensure all environment variables are secured, and verify that the JWT authentication flow is resilient against common attacks.",
+      "dueDate": "2026-04-22T19:37",
+      "userId": "1776780319692",
+      "status": "Completed",
+      "createdAt": "2026-04-21T14:07:55.808Z"
+    }
+  ]
+}
